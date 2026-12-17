@@ -1,0 +1,37 @@
+name: vrlizate_presence
+description: Live multi-user spatial avatar presence for VRlizate SDK with zero-config
+  LAN Wi-Fi UDP broadcast, bounded wire codec, TTL pruning, and pluggable cloud transport.
+version: 1.0.0
+homepage: https://github.com/Open-Neom/vrlizate_presence
+repository: https://github.com/Open-Neom/vrlizate_presence
+issue_tracker: https://github.com/Open-Neom/vrlizate_presence/issues
+topics:
+  - vr
+  - multiplayer
+  - presence
+  - lan
+  - flutter
+
+platforms:
+  android:
+  ios:
+  macos:
+  windows:
+  linux:
+  web:
+
+environment:
+  sdk: ^3.10.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  vrlizate_avatar: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
