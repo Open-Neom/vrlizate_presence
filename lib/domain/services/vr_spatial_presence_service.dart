@@ -3,6 +3,7 @@ import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
 import 'package:vrlizate_avatar/vrlizate_avatar.dart' show VrAvatarAppearance;
+import 'package:vrlizate_commons/vrlizate_commons.dart';
 
 import '../models/vr_presence_packet.dart';
 import '../models/vr_presence_peer.dart';
@@ -28,7 +29,7 @@ class _TrackedPeer {
 /// cloud [VrPresenceTransport], filtering peers in the active room, pruning
 /// stale peers by TTL, deduplicating out-of-order sequences, and delivering
 /// real-time avatar greeting events.
-class VrSpatialPresenceService extends ChangeNotifier {
+class VrSpatialPresenceService extends ChangeNotifier with VrSintReactiveMixin {
   VrSpatialPresenceService({
     VrPresenceTransport? lanTransport,
     VrPresenceTransport? cloudTransport,
